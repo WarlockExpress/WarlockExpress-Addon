@@ -55,7 +55,7 @@ local function load(how)
 		if f == E.FILES[1] then text = SPY .. text end
 		if how == "off" and f == "Eats\\Switch.lua" then
 			local n
-			text, n = text:gsub("\nEats%.ENABLED = true", "\nEats.ENABLED = false", 1)
+			text, n = text:gsub("\nEats%.ENABLED = W%.EATS_ON == true", "\nEats.ENABLED = false", 1)
 			seen.switch = seen.switch + n
 		end
 		return text
@@ -82,7 +82,7 @@ end)
 test("eats switch: ENABLED = false registers nothing: no event, no net kind, no Eats frame, no saved eats key", function()
 	local w, c, seen = load("off")
 	eq(seen.files, #E.FILES, "the Eats files load")
-	eq(seen.switch, 1, "Switch.lua has the line Eats.ENABLED = true of its own")
+	eq(seen.switch, 1, "Switch.lua has the line Eats.ENABLED = W.EATS_ON == true of its own")
 	local spy = c.W.eatsSpy
 	ok(type(spy) == "table", "the spy ran in front of the first Eats file")
 	spy = spy or { on = {}, login = 0, listen = {}, kinds = {} }

@@ -427,8 +427,10 @@ function PAGES.ridingAdv()
 	return {
 		{ id = "network", rows = network },
 		{ id = "driver", title = W.L["Your driver"], rows = {
-			switch("autoAccept", W.L["Auto-accept my driver's invite"], W.L["Only the driver you booked, or the Mage bringing your Express Eats order; nobody else."],
-				W.L["When the driver you booked, or the Mage bringing your Express Eats order, invites you, WarlockExpress joins their group for you. Invites from anyone else are left alone."]),
+			-- (WarlockExpress: with Express Eats not built in, Eats/Switch.lua, its words are not said here either)
+			switch("autoAccept", W.L["Auto-accept my driver's invite"], type(W.Eats) == "table" and W.L["Only the driver you booked, or the Mage bringing your Express Eats order; nobody else."] or W.L["Only the driver you booked; nobody else."],
+				type(W.Eats) == "table" and W.L["When the driver you booked, or the Mage bringing your Express Eats order, invites you, WarlockExpress joins their group for you. Invites from anyone else are left alone."]
+					or W.L["When the driver you booked invites you, WarlockExpress joins their group for you. Invites from anyone else are left alone."]),
 			switch("autoLeave", W.L["Leave the driver's group after I pay"], W.L["A few seconds after your payment has gone through."],
 				W.L["Leaves the driver's group by itself a few seconds after you've paid (never in combat)."]),
 			{ id = "thankText", kind = "field", title = W.L["Whisper my driver a thank-you after I pay"], sub = W.L["In your own words (empty: sends nothing)."], value = Mod.Value("thankText"),
