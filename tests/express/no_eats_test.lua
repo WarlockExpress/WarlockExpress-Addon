@@ -1,4 +1,4 @@
--- WarlockExpress 0.0.1 ships without Express Eats (Eats/Switch.lua: Eats.ENABLED needs W.EATS_ON): nothing of it is built,
+-- WarlockExpress 0.0.2 ships without Express Eats (Eats/Switch.lua: Eats.ENABLED needs W.EATS_ON): nothing of it is built,
 -- shown, sent or said. The fake game builds Eats in for its own tests; w.eats = false plays the release.
 -- Loaded by tests/run.lua with its helper table T.
 local T = ...

@@ -8961,7 +8961,7 @@ function World:addClient(name, opts)
 		-- (w.express = true, opts.express = true): the tests written for Wuber count every channel message, and the backup's
 		-- copies would count twice. tests/express/ turn it on.
 		if addon == "WarlockExpress" and not (opts.express or self.express) then ns.EXPRESS_ON = false end
-		-- (WarlockExpress 0.0.1) Express Eats is not built into the release (Eats/Switch.lua: W.EATS_ON); the fake game builds it in
+		-- (WarlockExpress 0.0.2) Express Eats is not built into the release (Eats/Switch.lua: W.EATS_ON); the fake game builds it in
 		-- so its tests still run, unless the world or the client says w.eats = false / opts.eats = false.
 		if addon == "WarlockExpress" and opts.eats ~= false and self.eats ~= false then ns.EATS_ON = true end
 		-- opts.languageOff = "deDE": that language is taken off the gate the way it is taken off for players, by

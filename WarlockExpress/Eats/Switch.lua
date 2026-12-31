@@ -16,7 +16,7 @@
 local _, W = ...
 local Eats = W.Mod("Eats.Core")
 -- THE CODE SWITCH: false = Express Eats is not built into this WarlockExpress (nothing of it registers or runs).
--- (WarlockExpress 0.0.1) off for now: no tab, no Settings group, no advert, no word of it anywhere. W.EATS_ON = true (set
+-- (WarlockExpress 0.0.2) off for now: no tab, no Settings group, no advert, no word of it anywhere. W.EATS_ON = true (set
 -- before the files load: the fake game does, tests/harness.lua) builds it in again.
 Eats.ENABLED = W.EATS_ON == true
 Eats.RANKS = true   -- THE RANK PICKER SWITCH: on in 2.6.1 (buyer's water/food picker and made-to-order Mages)

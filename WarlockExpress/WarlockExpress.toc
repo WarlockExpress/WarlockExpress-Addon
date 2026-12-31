@@ -3,7 +3,7 @@
 ## Notes: Warlock summons on demand. Works on the Wuber network (Wuber and Wyft requests too) with WExpress backup channels.
 ## Author: WarlockExpress (based on Wuber by Anita Lift)
 ## X-License: GPL-3.0-only
-## Version: 0.0.1
+## Version: 0.0.2
 ## IconTexture: Interface\AddOns\WarlockExpress\Media\icon
 ## SavedVariables: WExpressDB
 ## OptionalDeps: OpenMap

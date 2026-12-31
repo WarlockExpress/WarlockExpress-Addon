@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.2
+- Leaner build: a feature that isn't ready yet is switched off for now.
+- Settings: the help text of "Auto-accept my driver's invite" is simpler.
+
 ## 0.0.1
 First release of WarlockExpress, based on Wuber 4.2.0.
 
